@@ -11,3 +11,7 @@ Rimworld code exists, and while it has ways of doing things, and naming things, 
 ## Rimworld uses Hungarian Notation at its worst
 
 Why bring up `JobDriver`s? because (_probably, I haven't checked_) every job driver is prefixed with the string `JobDriver_`, every `JobGiver`, prefixed with `JobGiver_`. This is unnecessary. C# is a typed language, using the wrong type will throw an error, we don't need to denote type in every class name.
+
+## Commented code is dead code, remove it.
+
+The point of using git is to keep track of the project's history. Should we ever need to grab old code that got changed, we can refer to that. It doesn't need to live in main. If commented code sticks around long enough, it goes stale and becomes not relevant, at a certain point it won't even make sense with the context around it, and at that point, what is it contributing, and when do we know it's not useful? Repo mold is all it is.
