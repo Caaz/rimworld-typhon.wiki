@@ -15,3 +15,8 @@ Why bring up `JobDriver`s? Because (_probably, I haven't checked_) in Rimworld, 
 ## Commented code is dead code, remove it.
 
 The point of using git is to keep track of the project's history. Should we ever need to grab old code that got changed, we can refer to that. It doesn't need to live in main. If commented code sticks around long enough, it goes stale and becomes not relevant, at a certain point it won't even make sense with the context around it, and at that point, what is it contributing, and when do we know it's not useful? Repo mold is all it is.
+
+## Dependencies should be optional if possible
+
+One of the neat things about patches is that we can enable optional features and defs if certain mods exist. Some players hate Vanilla Expanded Framework, for whatever reason. By making it a dependency, we exclude those players as potential users of the mod. 
+As a developer, I don't want to have to re-write VEF features in this mod. Instead, we can design around the possibility of VEF not being enabled, and use VEF features only if they exist. This same mentality can be applied to any dependency. 
