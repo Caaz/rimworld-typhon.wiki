@@ -1,7 +1,6 @@
 # Pug
 
-## Style Guide
-Mixins should be focused on the specific task they're intending to solve.
+## Code
 - Use 2 spaces for indentation.
 - Use double quotes for attribute values.
 - Use mixins sparingly, and make sure they are specific to the task they are intended to solve. Avoid creating overly generic mixins that could be used in many different contexts.
@@ -10,10 +9,11 @@ Mixins should be focused on the specific task they're intending to solve.
 - Use comments to document the purpose of mixins and other complex code blocks.
 - Use the include keyword to include files, rather than the extends keyword. This will help to prevent long inheritance chains.
 
-## RimWorld tags
+## Tag Specifics
 - `defName` should follow the format `{modName}_{defType}_{name}`, where defType omits the trailing `Def` so for a "Phantom" PawnKindDef, we'd have `Typhon_PawnKind_Phantom`
 
 # C#
+## Code
 - Use PascalCase for class, struct, and interface names.
 - Use camelCase for method and property names.
 - Use UPPERCASE_WITH_UNDERSCORES for constant names.
