@@ -17,7 +17,10 @@
 - Use PascalCase for class, struct, and interface names.
 - Use camelCase for method and property names.
 - Use UPPERCASE_WITH_UNDERSCORES for constant names.
-- Avoid using Hungarian notation for variable names. Instead, use descriptive names that clearly convey the purpose of the variable.
-- Use namespaces to group related classes and avoid naming conflicts. For example, if you have a class called `TyphonRaid` that inherits from `IncidentWorker`, you could place it in the `Typhon.IncidentWorker` namespace.
+- Use 4-space tabs for indentation.
+- Use namespaces to group related classes and avoid naming conflicts. 
+  - For example, if you have a class called `TyphonRaid` that inherits from `IncidentWorker`, you could place it in the `Typhon.IncidentWorker` namespace.
+- Avoid using Hungarian notation for variable names. Instead, use descriptive names that clearly convey the purpose of the variable. 
+- Avoid using single-letter names for variables.
 - Avoid using comments. Instead, strive to write simple, self-explanatory code that does not require additional documentation.
 - Avoid using the var keyword. Always specify the type of a variable explicitly.
