@@ -1,5 +1,9 @@
 # Description
-Typhon v3 is a full overhaul and rewrite of previous versions. During this change, I intend to bring Typhon's abilities and jobs more inline with what RimWorld's vanilla systems expect. This effort should ensure there's less odd bugs in the mod's code, because there should be less mod code. Also, Typhon being psyhic creatures means this re-write will rely on Royalty, for psychic stats and abilities.
+Typhon v3 is a full overhaul and rewrite of previous versions. Here's what's planned for Version 3's release.
+
+## Summary
+- A set of new Psycasts, balanced around similar royalty psycasts.
+- Almost all Typhon from Prey. (including variants!)
 
 ## Goals
 ### Abilities
@@ -20,9 +24,6 @@ The mimic typhon hides using the Mimic Matter ability, and ambushes unsuspecting
 - **Thermal Mimic**: Similar to normal mimics, with an aura that causes nearby pawns to be ignited.
 - **Voltaic Mimic**: Similar again to normal mimics, with an aura that applies EMP damage to nearby buildings and pawns.
 - **Etheric Mimic**: Similar again to normal mimics, which on death creates a cloud of damaging... toxins? Something
-
-#### Nightmare
-Nightmare typhon will be large typhon that only appear when there are many typhon on the map already, or shown via events. In either case, they should be powerful typhon that are essentially beefed up Phantoms They should be considered a boss event.
 
 #### Phantoms
 Phantom typhon wander the area and use their psycast abilities to teleport around melee targets, as well as shoot their kinetic orbs.
