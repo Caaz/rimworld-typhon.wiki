@@ -1,9 +1,3 @@
-In the interest of developing good code here, I've got some ground rules if you'd like to contribute. Right now, none of this is set in stone, and I would love to hear arguments to the contrary of anything I have here. They are open for conversation, as I don't consider myself an expert, just opinionated.
-
-That said, it's my project, and I will die opinionated. I'll add to this as I go along.
-
-# Commandments
-
 ## Rimworld code is not a guideline
 
 Rimworld code exists, and while it has ways of doing things, and naming things, that doesn't mean this project needs to follow those ways. Nothing in rimworld is going to explode because I named a `JobDriver` `GetThisBread`. It'll execute it fine, it doesn't raise any warnings, so why bother following their pattern of `JobDriver_GetThisBread`
