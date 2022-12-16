@@ -27,7 +27,7 @@ The mimic typhon hides using the Mimic Matter ability, and ambushes unsuspecting
 
 ### Phantoms
 Phantom typhon wander the area and use their psycast abilities to teleport around melee targets, as well as shoot their kinetic orbs.
-##### Variants
+#### Variants
 - **Thermal Phantoms**: Fire-imbued Phantoms, with the Superthermal ability.
 - **Etheric Phantoms**: More powerful psychic Phantoms, with a more powerful Phantom Shift, which creates a secondary phantom. They also leave behind a damaging substance when they die.
 - **Voltaic Phantom**: Electricity-imbued Phantoms, with an electrified Kinetic Blast, and an emp field to disable turrets and other electronics.
