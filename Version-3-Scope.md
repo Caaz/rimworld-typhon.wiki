@@ -1,9 +1,13 @@
 # Description
 Typhon v3 is a full overhaul and rewrite of previous versions. Here's what's planned for Version 3's release.
 
-# Summary
+# Feature Summary
 - A set of new Psycasts, balanced around similar royalty psycasts.
 - Almost all Typhon from Prey. (including variants!)
+# Technical Summary
+- Rewrite all current abilities from custom jobs and logic, to psycasts.
+  - Using RimWorld's code means RimWorld won't complain about spookiness
+  - Specifically, Mimics using a hidden pawnkind is causing issues. Using something similar to how jump packs work simplifiy, and generally make mimics less buggy.
 
 # Goals
 ## Abilities
